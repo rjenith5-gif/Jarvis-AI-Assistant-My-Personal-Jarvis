@@ -1,0 +1,6 @@
+{
+  "name": "JARVIS",
+  "description": "A highly efficient AI assistant integrated into an Android device designed to execute user commands like opening apps and controlling media with an Iron Man style JARVIS persona.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
